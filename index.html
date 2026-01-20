@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example</title>
+    <link rel="shortcut icon" href="https://i.redd.it/ki2tlww8buw71.jpg" type="image/x-icon">
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            text-align: center;
+            border:1px solid black;
+        }
+        #table__head {
+            color:crimson;
+            background-color: lightblue;
+        }
+        th {
+            background-color: lightcyan;
+        }
+        form {
+            margin-top: 1%;
+            display: grid;
+            justify-content: center;
+            text-align: center;
+            gap: 15%;
+        }
+        
+        .radio_input_label {
+            color:green;
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        .text_input_label {
+            color:blue;
+            font-weight: 700;
+        }
+
+        input::placeholder {
+            font-weight: 900;
+        }
+
+        input[type="submit"] {
+            width: 100px;
+            height: 30px;
+            font-weight: 700;
+            color:  navy;
+            background-color: lightgreen;
+            border: 2px solid green;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td id="table__head" colspan="5"><h1>Мої хобі</h1></td>
+        </tr>
+        
+        <tr>
+            <th>
+                <p>1. Хакінг (пентестінг)</p>
+            </th>
+            <th>
+                <p>2. Мережеві технології</p>
+            </th>
+            <th>
+                <p>3. Операційні системи</p>
+            </th>
+            <th>
+                <p>4. Точні науки (математика, фізика, хімія)</p>
+            </th>
+            <th>
+                <p>5. Готування їжі</p>
+            </th>
+        </tr>
+
+        <tr>
+            <td>
+                <img src="https://i.kym-cdn.com/entries/icons/facebook/000/021/807/ig9OoyenpxqdCQyABmOQBZDI0duHk2QZZmWg2Hxd4ro.jpg" alt="Elliot from Mr Robot" width="330px">
+            </td>
+            <td>
+                <img src="https://server-shop.ua/assets/images/resources/10692/computer-network-system-design-diagram.png" alt="Web image" width="270px">
+            </td>
+            <td>
+                <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiDoH0lr64EubfBROqT_c-m7RVOnC1OLBurCGQpgqwWEhZg5ug" alt="Tux image" width="160px">
+            </td>
+            <td>
+                <img src="https://i.pinimg.com/236x/1b/c8/4b/1bc84b6ac35f138a29cc21a2c9461b41.jpg" alt="Nerd sticker image" width="210px">
+            </td>
+            <td>
+                <img src="https://naurok.com.ua/uploads/files/337179/209048/225136_html/images/209048.001.png" alt="Meal" width="220px">
+            </td>
+        </tr>
+    </table>
+
+    <form method="get">
+        <div>
+            <input type="radio" id="man" name="male" value="man">
+            <label for="man" class="radio_input_label">Чоловік</label>
+
+            <input type="radio" id="woman" name="male" value="woman">
+            <label for="woman" class="radio_input_label">Жінка</label>
+
+            <input type="radio" id="another" name="male" value="another">
+            <label for="another" class="radio_input_label">Інше</label>
+
+            <input type="radio" id="nothing" name="male" value="nothing" checked>
+            <label for="nothing" class="radio_input_label">Волію (-ємо) не відповідати</label>
+        </div>
+        <div>
+            <label for="user_name" class="text_input_label">Введіть своє ім'я: </label>
+            <input type="text" name="user_name" placeholder="Ім'я">
+        </div>
+        <div>
+            <label for="user_email" class="text_input_label">Введіть свою електронну пошту: </label>
+            <input type="email" name="user_email" placeholder="Електронна пошта">
+        </div>
+        <div>
+            <input type="submit" value="Підтвердити">
+        </div>
+    </form>
+</body>
+</html>
